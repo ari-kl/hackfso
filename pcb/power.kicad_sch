@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "c3681af4-3dcd-46cb-9f5f-e59b981318c9")
+	(uuid "f9079b3f-80bd-46c5-a447-71d3e4f98046")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -3840,7 +3840,7 @@
 				)
 			)
 		)
-		(property "Value" "Polyfuse"
+		(property "Value" "1.1A"
 			(at 123.19 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6076,7 +6076,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Green"
 			(at 132.3975 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +6713,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dcd8b1df-b451-4677-bfc1-8862656525e7")
 		(property "Reference" "#FLG04"
 			(at 185.42 23.495 0)
@@ -6727,7 +6726,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 185.42 20.32 0)
+			(at 191.008 20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7117,7 +7116,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
+		(property "Value" "600R@100MHz"
 			(at 177.7492 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
