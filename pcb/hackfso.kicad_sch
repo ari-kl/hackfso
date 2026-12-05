@@ -2,9 +2,377 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid c49dacdb-2c31-43ab-8810-fb4433d5b725)
+	(uuid "c49dacdb-2c31-43ab-8810-fb4433d5b725")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 204.47 39.37)
+		(size 43.18 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "00240c8b-bfe7-4f78-b6ae-a83717bad885")
+		(property "Sheetname" "Ethernet"
+			(at 204.47 38.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 204.47 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 97.79)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b519e2b-b8a7-4f82-bdcb-97bf868a556d")
+		(property "Sheetname" "TX Bias"
+			(at 35.56 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tx_bias.kicad_sch"
+			(at 35.56 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 99.06)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e676e26-d84a-43a6-859e-4d4b59ebbe27")
+		(property "Sheetname" "RX Slicer"
+			(at 152.4 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rx_slicer.kicad_sch"
+			(at 152.4 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 34.29)
+		(size 73.66 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5e89dcf1-1952-4fe9-8cd4-46c062c5db8b")
+		(property "Sheetname" "Power"
+			(at 35.56 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 35.56 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 62.23 99.06)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b17a97d2-1932-4a74-8f31-478c5d374911")
+		(property "Sheetname" "TX Modulation"
+			(at 62.23 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tx_mod.kicad_sch"
+			(at 62.23 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 97.79)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b203af7d-7252-4d66-803d-2fb62e936750")
+		(property "Sheetname" "RX TIA"
+			(at 123.19 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rx_tia.kicad_sch"
+			(at 123.19 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 31.75)
+		(size 50.8 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e6db9692-338b-4939-8c62-e65c5bcda3f1")
+		(property "Sheetname" "MCU"
+			(at 127 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 127 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 100.33)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e740c9ed-5172-4155-ac1a-711f137e1bc9")
+		(property "Sheetname" "TX Laser Driver"
+			(at 88.9 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tx_laser_driver.kicad_sch"
+			(at 88.9 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725"
+					(page "7")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
