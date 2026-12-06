@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "eb3175ed-70d3-4c14-a2ba-4a6d399eee55")
+	(uuid "49fd65d0-c39c-443a-a21b-eb3f4e92f626")
 	(paper "A4")
 	(title_block
 		(title "TX Laser Biasing")
@@ -2029,9 +2029,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Pullup = laser off by default\nLASER_EN_N pulls down = laser on (disables gate)\n\n"
+	(text "Pullup = laser off by default\nLASER_EN_N pulls down = laser on (frees BIAS_SET)\n\n\n"
 		(exclude_from_sim no)
-		(at 157.48 47.752 0)
+		(at 157.226 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
