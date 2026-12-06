@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "404f440e-3961-4cec-b560-5d2c8cbb3217")
+	(uuid "eb3175ed-70d3-4c14-a2ba-4a6d399eee55")
 	(paper "A4")
 	(title_block
 		(title "TX Laser Biasing")
@@ -3720,6 +3720,84 @@
 			(project "hackfso"
 				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/3b519e2b-b8a7-4f82-bdcb-97bf868a556d"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 64.77 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9081eee7-17d0-4697-af56-103e5b9fcbd0")
+		(property "Reference" "TP6"
+			(at 62.992 72.644 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 62.992 75.184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 64.77 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "420d2583-e0d5-4be4-ad8b-51fd55740e64")
+		)
+		(instances
+			(project "hackfso"
+				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/3b519e2b-b8a7-4f82-bdcb-97bf868a556d"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
