@@ -52,8 +52,8 @@
 		)
 	)
 	(sheet
-		(at 35.56 97.79)
-		(size 12.7 3.81)
+		(at 34.29 96.52)
+		(size 20.32 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "3b519e2b-b8a7-4f82-bdcb-97bf868a556d")
 		(property "Sheetname" "TX Bias"
-			(at 35.56 97.0784 0)
+			(at 34.29 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "tx_bias.kicad_sch"
-			(at 35.56 102.1846 0)
+			(at 34.29 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +87,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LD_K" input
+			(at 44.45 96.52 90)
+			(uuid "07906c20-384c-4878-b1f4-6af908510dc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LASER_EN_N" input
+			(at 49.53 96.52 90)
+			(uuid "21ee84a4-93f9-47ea-9975-91477dcf36ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -179,6 +199,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_DN" input
+			(at 72.39 34.29 90)
+			(uuid "b296998e-9070-4bbd-9196-580a6f202e51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" input
+			(at 82.55 34.29 90)
+			(uuid "6d97858e-af28-4917-bb9b-532cf51efa89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
