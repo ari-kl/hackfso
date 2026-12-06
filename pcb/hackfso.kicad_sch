@@ -5,6 +5,16 @@
 	(uuid "c49dacdb-2c31-43ab-8810-fb4433d5b725")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 54.61 102.87) (xy 69.85 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98880d23-3ed8-4d8c-b70f-0edb8f40b42f")
+	)
 	(sheet
 		(at 204.47 39.37)
 		(size 43.18 25.4)
@@ -90,7 +100,7 @@
 			)
 		)
 		(pin "LD_K" input
-			(at 44.45 96.52 90)
+			(at 54.61 102.87 0)
 			(uuid "07906c20-384c-4878-b1f4-6af908510dc6")
 			(effects
 				(font
@@ -100,7 +110,7 @@
 			)
 		)
 		(pin "LASER_EN_N" input
-			(at 49.53 96.52 90)
+			(at 54.61 107.95 0)
 			(uuid "21ee84a4-93f9-47ea-9975-91477dcf36ce")
 			(effects
 				(font
@@ -230,13 +240,12 @@
 		)
 	)
 	(sheet
-		(at 62.23 99.06)
+		(at 104.14 105.41)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -246,7 +255,7 @@
 		)
 		(uuid "b17a97d2-1932-4a74-8f31-478c5d374911")
 		(property "Sheetname" "TX Modulation"
-			(at 62.23 98.3484 0)
+			(at 104.14 104.6984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -257,7 +266,7 @@
 			)
 		)
 		(property "Sheetfile" "tx_mod.kicad_sch"
-			(at 62.23 103.4546 0)
+			(at 104.14 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -368,8 +377,8 @@
 		)
 	)
 	(sheet
-		(at 88.9 100.33)
-		(size 12.7 3.81)
+		(at 69.85 99.06)
+		(size 25.4 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -384,7 +393,7 @@
 		)
 		(uuid "e740c9ed-5172-4155-ac1a-711f137e1bc9")
 		(property "Sheetname" "TX Laser Driver"
-			(at 88.9 99.6184 0)
+			(at 69.85 98.3484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -395,7 +404,7 @@
 			)
 		)
 		(property "Sheetfile" "tx_laser_driver.kicad_sch"
-			(at 88.9 104.7246 0)
+			(at 69.85 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -403,6 +412,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LD_K" output
+			(at 69.85 102.87 180)
+			(uuid "50d8d490-aa3d-45df-ba46-b796412cb748")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LASER_MON" input
+			(at 69.85 107.95 180)
+			(uuid "e6050f77-6ae2-4ebf-b2ce-3787a4c50a77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
