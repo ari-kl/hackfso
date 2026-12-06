@@ -2069,7 +2069,7 @@
 		)
 		(uuid "3540fd0e-342e-483e-a32d-a893535f7cf8")
 	)
-	(text "MCP6002 can have up to +-4.5 mV offset\nAt 14.8 mA: 47R is ~0.696V \nso 4.5 mV is ~0.64% max error"
+	(text "MCP6002 can have up to +-4.5 mV offset\nAt 14.3 mA: 47R is ~0.674V \nso 4.5 mV is ~0.67% max error"
 		(exclude_from_sim no)
 		(at 117.856 97.282 0)
 		(effects
@@ -2089,7 +2089,7 @@
 		)
 		(uuid "9b686a5e-3d6c-42f2-b882-fd6d9a7623a5")
 	)
-	(text "Max Bias Current when RV1(top) = 0, RV1(bottom) = 10k\nR4 = 37.4k, RV1 = 10k, R5 = 0\nI = 3.3V / (47.4k) = 69.62 uA\nBIAS_SET = 3.3 V - I*(37.4k + RV1(top)) = 3.3V - (69.62 uA*37.4k) = 0.696 V\nI_laser = 0.696 V / 47 = 14.8 mA"
+	(text "Max Bias Current when RV1(top) = 0, RV1(bottom) = 10k\nR4 = 39k, RV1 = 10k, R5 = 0\nI = 3.3V / (49k) = 67.34 uA\nBIAS_SET = 3.3 V - I*(39k + RV1(top)) = 3.3V - (67.34 uA*39k) = 0.674 V\nI_laser = 0.674 V / 47 = 14.3 mA"
 		(exclude_from_sim no)
 		(at 85.598 42.418 0)
 		(effects
@@ -2607,6 +2607,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 134.62 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5e2e76b2-42ee-467d-8caa-48e3b881e8d2")
 		)
@@ -2645,7 +2656,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "37.4k"
+		(property "Value" "39k"
 			(at 54.61 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2679,6 +2690,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23153"
 			(at 52.07 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3035,6 +3057,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 167.64 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6bae1718-029b-4d25-8c57-f80fc9aea26a")
 		)
@@ -3194,6 +3227,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17477"
+			(at 52.07 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "af60b901-b74c-4eda-a01e-3bbae4c68cec")
 		)
@@ -3266,6 +3310,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 104.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17714"
 			(at 104.14 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3733,6 +3788,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 71.12 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 71.12 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4215,6 +4281,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 59.69 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "32208457-b271-46ff-8fe3-182d4cc2d7a1")
 		)
@@ -4404,6 +4481,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 92.71 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f7559f77-d20a-4495-b471-4d57f9112c8f")
 		)
@@ -4511,7 +4599,7 @@
 				)
 			)
 		)
-		(property "LCSC" " C20526"
+		(property "LCSC" "C20526"
 			(at 101.6 68.58 0)
 			(hide yes)
 			(show_name no)
