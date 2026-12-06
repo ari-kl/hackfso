@@ -424,7 +424,7 @@
 				(justify left)
 			)
 		)
-		(pin "LASER_MON" input
+		(pin "LASER_MON" output
 			(at 69.85 107.95 180)
 			(uuid "e6050f77-6ae2-4ebf-b2ce-3787a4c50a77")
 			(effects

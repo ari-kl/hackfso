@@ -1359,7 +1359,7 @@
 		)
 		(uuid "00b77c38-642d-46a1-bedf-a13659c179be")
 	)
-	(text "LD1: ROHM pin 3 (common) is pin 2 here\nFit D_REV before LD1\nLaser not assembled by JLC"
+	(text "LD1: ROHM pin 3 (common) is pin 2 here\nFit D2 before LD1\nLaser not assembled by JLC"
 		(exclude_from_sim no)
 		(at 73.914 74.422 0)
 		(effects
@@ -1379,7 +1379,7 @@
 		)
 		(uuid "4ce4388b-de77-4e6a-a35f-03de32cf9b72")
 	)
-	(text "C_MON smooths out light\nto get an average and avoid flicker\ntime constant = 1 ms"
+	(text "C10 smooths out light\nto get an average and avoid flicker\ntime constant = 1 ms"
 		(exclude_from_sim no)
 		(at 193.802 91.44 0)
 		(effects
@@ -1642,7 +1642,7 @@
 		(uuid "1cedf282-fe2a-4240-a3bd-015fe9f8795b")
 	)
 	(hierarchical_label "LASER_MON"
-		(shape input)
+		(shape output)
 		(at 180.34 78.74 0)
 		(effects
 			(font
@@ -2161,7 +2161,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52e0ea68-1574-4223-b612-c3e2b3295851")
-		(property "Reference" "C_MON1"
+		(property "Reference" "C10"
 			(at 168.91 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2236,7 +2236,7 @@
 		(instances
 			(project "hackfso"
 				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/e740c9ed-5172-4155-ac1a-711f137e1bc9"
-					(reference "C_MON1")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -2253,7 +2253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "705a83c3-3539-4670-80a6-d3d7e30209de")
-		(property "Reference" "R_MON1"
+		(property "Reference" "R11"
 			(at 148.082 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2328,7 +2328,7 @@
 		(instances
 			(project "hackfso"
 				(path "/c49dacdb-2c31-43ab-8810-fb4433d5b725/e740c9ed-5172-4155-ac1a-711f137e1bc9"
-					(reference "R_MON1")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2367,7 +2367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric,"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.4052 104.14 0)
 			(hide yes)
 			(show_name no)
