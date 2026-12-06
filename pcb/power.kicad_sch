@@ -3033,6 +3033,16 @@
 		)
 		(uuid "b00190c4-d1e3-4b93-9cbd-20b584adc9e9")
 	)
+	(text "We want ~2.4 V across D1 (1-2 mA)\n\n(3.3 V - 2.4 V) / 560R = ~1.6 mA"
+		(exclude_from_sim no)
+		(at 126.746 103.124 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e07bb1a3-7523-4422-a9ac-fc0d006c1ce0")
+	)
 	(text "Bulk Capacitor for power bursts\n"
 		(exclude_from_sim no)
 		(at 128.524 52.07 0)
@@ -4319,6 +4329,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 146.05 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0813875-b61e-48a8-b27f-1060f559ebc3")
 		)
@@ -4514,7 +4535,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "560"
 			(at 123.19 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4557,7 +4578,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17513"
+		(property "LCSC" "C28636"
 			(at 123.19 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -6210,6 +6231,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2297"
+			(at 130.81 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3650ed09-dac3-4ff3-a717-b7a4d3d91398")
 		)
@@ -6417,7 +6449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 135.5852 76.2 0)
 			(hide yes)
 			(show_name no)
